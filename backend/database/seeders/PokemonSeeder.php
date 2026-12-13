@@ -5,6 +5,8 @@ namespace Database\Seeders;
 use App\Models\Pokemon;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
+
 
 class PokemonSeeder extends Seeder
 {
@@ -57,7 +59,7 @@ class PokemonSeeder extends Seeder
                 } catch (\Throwable $e) {
                     $species = null;
                     $this->command->warn("Failed to fetch species data for pokemon ID {$pokemonId}: ".$e->getMessage());
-                    \Log::error("Species fetch failed for ID {$pokemonId}: ".$e->getMessage());
+                    Log::error("Species fetch failed for ID {$pokemonId}: ".$e->getMessage());
 
                 }
 
@@ -73,7 +75,7 @@ class PokemonSeeder extends Seeder
                 } catch (\Throwable $e) {
                     $failedIds[] = $pokemonId;
                     $this->command->warn("Failed to seed Pokemon ID {$pokemonId}: ".$e->getMessage());
-                    \Log::error("Seeder failed for ID {$pokemonId}: ".$e->getMessage());
+                    Log::error("Seeder failed for ID {$pokemonId}: ".$e->getMessage());
 
                     continue;
 

@@ -123,3 +123,14 @@ class EvolutionChainSeeder extends Seeder
         return (int) end($parts);
     }
 }
+
+
+/* 
+
+Skipped Pokemon: dudunsparce, deoxys, wormadam, giratina,
+shaymin, basculin, darmanitan, tornadus, thundurus, landorus,
+keldeo, meloetta, meowstic, aegislash, pumpkaboo, zygarde, oricorio,
+lycanroc, wishiwashi, minior, mimikyu, toxtricity, eiscue, indeedee, morpeko,
+urshifu, enamorus, oinkologne, maushold, squawkabilly, palafin, tatsugiri
+
+*/
