@@ -11,8 +11,8 @@ type Pokemon struct {
 	SpriteURL          *string        `json:"sprite_url"`
 	OfficialArtworkURL *string        `json:"official_artwork_url"`
 	Description        *string        `json:"description"`
-	Height             float64        `json:"height"`
-	Weight             float64        `json:"weight"`
+	Height             *float64        `json:"height"`
+	Weight             *float64        `json:"weight"`
 	BaseExperience     int            `json:"base_experience"`
 
 	CreatedAt time.Time `json:"created_at"`
